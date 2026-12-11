@@ -1,628 +1,44 @@
 {
   "version": 1,
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "area": "FI",
-  "price_source": "ENTSO-E",
+  "price_source": "forecast",
   "timezone": "Europe/Helsinki",
-  "generated_at": "2026-12-10T14:00:35.910569+00:00",
+  "generated_at": "2026-12-11T05:59:55.975745+00:00",
   "utc_offset_hours": 2,
   "price_stats": {
-    "min_cents_kwh": 4.999,
+    "min_cents_kwh": 3.8885,
     "max_cents_kwh": 15.0,
-    "avg_cents_kwh": 9.7333
+    "avg_cents_kwh": 8.6766
   },
-  "required_minutes": 180,
+  "required_minutes": 330,
   "retained_minutes": 0,
   "max_windows": null,
-  "total_minutes": 180,
-  "avg_price_cents_kwh": 5.7973,
-  "avg_optimal_price_cents_kwh": 5.0816,
-  "windows_before_merge": 3,
-  "merge_extra_cost_cents_kwh": 0.082,
-  "preferred_window_start": "21:00",
-  "preferred_window_end": "06:30",
-  "configured_window_start_utc": "2026-12-10T19:00:00+00:00",
-  "configured_window_end_utc": "2026-12-11T04:30:00+00:00",
-  "schedule_uses_forecast": false,
+  "total_minutes": 330,
+  "avg_price_cents_kwh": 4.2824,
+  "avg_optimal_price_cents_kwh": 4.2824,
+  "windows_before_merge": 1,
+  "merge_extra_cost_cents_kwh": 0.0,
+  "preferred_window_start": "any",
+  "preferred_window_end": "any",
+  "configured_window_start_utc": "2026-12-11T05:59:55.975745+00:00",
+  "configured_window_end_utc": "2026-12-12T23:00:00+00:00",
+  "schedule_uses_forecast": true,
   "windows": [
     {
-      "start": "21:15",
-      "end": "22:45",
-      "duration_minutes": 90,
-      "avg_price_cents_kwh": 5.7852
-    },
-    {
-      "start": "23:30",
-      "end": "01:00",
-      "duration_minutes": 90,
-      "avg_price_cents_kwh": 5.8095
+      "start": "02:30",
+      "end": "08:00",
+      "duration_minutes": 330,
+      "avg_price_cents_kwh": 4.2824
     }
   ],
   "window_starts_utc": [
-    "2026-12-10T19:15:00+00:00",
-    "2026-12-10T21:30:00+00:00"
+    "2026-12-12T00:30:00+00:00"
   ],
   "window_ends_utc": [
-    "2026-12-10T20:45:00+00:00",
-    "2026-12-10T23:00:00+00:00"
+    "2026-12-12T06:00:00+00:00"
   ],
   "price_slots": [
-    {
-      "start_utc": "2026-12-08T23:00:00+00:00",
-      "price_cents_kwh": 13.429,
-      "charging": false,
-      "optimal": false
-    },
-    {
-      "start_utc": "2026-12-08T23:15:00+00:00",
-      "price_cents_kwh": 13.618,
-      "charging": false,
-      "optimal": false
-    },
-    {
-      "start_utc": "2026-12-08T23:30:00+00:00",
-      "price_cents_kwh": 11.99,
-      "charging": false,
-      "optimal": false
-    },
-    {
-      "start_utc": "2026-12-08T23:45:00+00:00",
-      "price_cents_kwh": 12.001,
-      "charging": false,
-      "optimal": false
-    },
-    {
-      "start_utc": "2026-12-09T00:00:00+00:00",
-      "price_cents_kwh": 11.503,
-      "charging": false,
-      "optimal": false
-    },
-    {
-      "start_utc": "2026-12-09T00:15:00+00:00",
-      "price_cents_kwh": 12.993,
-      "charging": false,
-      "optimal": false
-    },
-    {
-      "start_utc": "2026-12-09T00:30:00+00:00",
-      "price_cents_kwh": 13.684,
-      "charging": false,
-      "optimal": false
-    },
-    {
-      "start_utc": "2026-12-09T00:45:00+00:00",
-      "price_cents_kwh": 14.358,
-      "charging": false,
-      "optimal": false
-    },
-    {
-      "start_utc": "2026-12-09T01:00:00+00:00",
-      "price_cents_kwh": 12.694,
-      "charging": false,
-      "optimal": false
-    },
-    {
-      "start_utc": "2026-12-09T01:15:00+00:00",
-      "price_cents_kwh": 12.116,
-      "charging": false,
-      "optimal": false
-    },
-    {
-      "start_utc": "2026-12-09T01:30:00+00:00",
-      "price_cents_kwh": 12.868,
-      "charging": false,
-      "optimal": false
-    },
-    {
-      "start_utc": "2026-12-09T01:45:00+00:00",
-      "price_cents_kwh": 14.732,
-      "charging": false,
-      "optimal": false
-    },
-    {
-      "start_utc": "2026-12-09T02:00:00+00:00",
-      "price_cents_kwh": 11.638,
-      "charging": false,
-      "optimal": false
-    },
-    {
-      "start_utc": "2026-12-09T02:15:00+00:00",
-      "price_cents_kwh": 12.133,
-      "charging": false,
-      "optimal": false
-    },
-    {
-      "start_utc": "2026-12-09T02:30:00+00:00",
-      "price_cents_kwh": 13.26,
-      "charging": false,
-      "optimal": false
-    },
-    {
-      "start_utc": "2026-12-09T02:45:00+00:00",
-      "price_cents_kwh": 14.995,
-      "charging": false,
-      "optimal": false
-    },
-    {
-      "start_utc": "2026-12-09T03:00:00+00:00",
-      "price_cents_kwh": 11.994,
-      "charging": false,
-      "optimal": false
-    },
-    {
-      "start_utc": "2026-12-09T03:15:00+00:00",
-      "price_cents_kwh": 11.951,
-      "charging": false,
-      "optimal": false
-    },
-    {
-      "start_utc": "2026-12-09T03:30:00+00:00",
-      "price_cents_kwh": 13.316,
-      "charging": false,
-      "optimal": false
-    },
-    {
-      "start_utc": "2026-12-09T03:45:00+00:00",
-      "price_cents_kwh": 15.0,
-      "charging": false,
-      "optimal": false
-    },
-    {
-      "start_utc": "2026-12-09T04:00:00+00:00",
-      "price_cents_kwh": 13.393,
-      "charging": false,
-      "optimal": false
-    },
-    {
-      "start_utc": "2026-12-09T04:15:00+00:00",
-      "price_cents_kwh": 14.042,
-      "charging": false,
-      "optimal": false
-    },
-    {
-      "start_utc": "2026-12-09T04:30:00+00:00",
-      "price_cents_kwh": 16.309,
-      "charging": false,
-      "optimal": false
-    },
-    {
-      "start_utc": "2026-12-09T04:45:00+00:00",
-      "price_cents_kwh": 16.541,
-      "charging": false,
-      "optimal": false
-    },
-    {
-      "start_utc": "2026-12-09T05:00:00+00:00",
-      "price_cents_kwh": 16.241,
-      "charging": false,
-      "optimal": false
-    },
-    {
-      "start_utc": "2026-12-09T05:15:00+00:00",
-      "price_cents_kwh": 17.645,
-      "charging": false,
-      "optimal": false
-    },
-    {
-      "start_utc": "2026-12-09T05:30:00+00:00",
-      "price_cents_kwh": 20.419,
-      "charging": false,
-      "optimal": false
-    },
-    {
-      "start_utc": "2026-12-09T05:45:00+00:00",
-      "price_cents_kwh": 22.704,
-      "charging": false,
-      "optimal": false
-    },
-    {
-      "start_utc": "2026-12-09T06:00:00+00:00",
-      "price_cents_kwh": 23.83,
-      "charging": false,
-      "optimal": false
-    },
-    {
-      "start_utc": "2026-12-09T06:15:00+00:00",
-      "price_cents_kwh": 24.52,
-      "charging": false,
-      "optimal": false
-    },
-    {
-      "start_utc": "2026-12-09T06:30:00+00:00",
-      "price_cents_kwh": 24.724,
-      "charging": false,
-      "optimal": false
-    },
-    {
-      "start_utc": "2026-12-09T06:45:00+00:00",
-      "price_cents_kwh": 25.0,
-      "charging": false,
-      "optimal": false
-    },
-    {
-      "start_utc": "2026-12-09T07:00:00+00:00",
-      "price_cents_kwh": 24.987,
-      "charging": false,
-      "optimal": false
-    },
-    {
-      "start_utc": "2026-12-09T07:15:00+00:00",
-      "price_cents_kwh": 25.0,
-      "charging": false,
-      "optimal": false
-    },
-    {
-      "start_utc": "2026-12-09T07:30:00+00:00",
-      "price_cents_kwh": 25.119,
-      "charging": false,
-      "optimal": false
-    },
-    {
-      "start_utc": "2026-12-09T07:45:00+00:00",
-      "price_cents_kwh": 25.163,
-      "charging": false,
-      "optimal": false
-    },
-    {
-      "start_utc": "2026-12-09T08:00:00+00:00",
-      "price_cents_kwh": 24.876,
-      "charging": false,
-      "optimal": false
-    },
-    {
-      "start_utc": "2026-12-09T08:15:00+00:00",
-      "price_cents_kwh": 25.0,
-      "charging": false,
-      "optimal": false
-    },
-    {
-      "start_utc": "2026-12-09T08:30:00+00:00",
-      "price_cents_kwh": 25.184,
-      "charging": false,
-      "optimal": false
-    },
-    {
-      "start_utc": "2026-12-09T08:45:00+00:00",
-      "price_cents_kwh": 27.205,
-      "charging": false,
-      "optimal": false
-    },
-    {
-      "start_utc": "2026-12-09T09:00:00+00:00",
-      "price_cents_kwh": 25.405,
-      "charging": false,
-      "optimal": false
-    },
-    {
-      "start_utc": "2026-12-09T09:15:00+00:00",
-      "price_cents_kwh": 25.405,
-      "charging": false,
-      "optimal": false
-    },
-    {
-      "start_utc": "2026-12-09T09:30:00+00:00",
-      "price_cents_kwh": 27.027,
-      "charging": false,
-      "optimal": false
-    },
-    {
-      "start_utc": "2026-12-09T09:45:00+00:00",
-      "price_cents_kwh": 25.656,
-      "charging": false,
-      "optimal": false
-    },
-    {
-      "start_utc": "2026-12-09T10:00:00+00:00",
-      "price_cents_kwh": 25.0,
-      "charging": false,
-      "optimal": false
-    },
-    {
-      "start_utc": "2026-12-09T10:15:00+00:00",
-      "price_cents_kwh": 25.0,
-      "charging": false,
-      "optimal": false
-    },
-    {
-      "start_utc": "2026-12-09T10:30:00+00:00",
-      "price_cents_kwh": 25.03,
-      "charging": false,
-      "optimal": false
-    },
-    {
-      "start_utc": "2026-12-09T10:45:00+00:00",
-      "price_cents_kwh": 25.67,
-      "charging": false,
-      "optimal": false
-    },
-    {
-      "start_utc": "2026-12-09T11:00:00+00:00",
-      "price_cents_kwh": 25.904,
-      "charging": false,
-      "optimal": false
-    },
-    {
-      "start_utc": "2026-12-09T11:15:00+00:00",
-      "price_cents_kwh": 25.548,
-      "charging": false,
-      "optimal": false
-    },
-    {
-      "start_utc": "2026-12-09T11:30:00+00:00",
-      "price_cents_kwh": 25.0,
-      "charging": false,
-      "optimal": false
-    },
-    {
-      "start_utc": "2026-12-09T11:45:00+00:00",
-      "price_cents_kwh": 25.264,
-      "charging": false,
-      "optimal": false
-    },
-    {
-      "start_utc": "2026-12-09T12:00:00+00:00",
-      "price_cents_kwh": 27.317,
-      "charging": false,
-      "optimal": false
-    },
-    {
-      "start_utc": "2026-12-09T12:15:00+00:00",
-      "price_cents_kwh": 24.984,
-      "charging": false,
-      "optimal": false
-    },
-    {
-      "start_utc": "2026-12-09T12:30:00+00:00",
-      "price_cents_kwh": 24.066,
-      "charging": false,
-      "optimal": false
-    },
-    {
-      "start_utc": "2026-12-09T12:45:00+00:00",
-      "price_cents_kwh": 24.046,
-      "charging": false,
-      "optimal": false
-    },
-    {
-      "start_utc": "2026-12-09T13:00:00+00:00",
-      "price_cents_kwh": 25.405,
-      "charging": false,
-      "optimal": false
-    },
-    {
-      "start_utc": "2026-12-09T13:15:00+00:00",
-      "price_cents_kwh": 24.981,
-      "charging": false,
-      "optimal": false
-    },
-    {
-      "start_utc": "2026-12-09T13:30:00+00:00",
-      "price_cents_kwh": 25.0,
-      "charging": false,
-      "optimal": false
-    },
-    {
-      "start_utc": "2026-12-09T13:45:00+00:00",
-      "price_cents_kwh": 23.123,
-      "charging": false,
-      "optimal": false
-    },
-    {
-      "start_utc": "2026-12-09T14:00:00+00:00",
-      "price_cents_kwh": 25.0,
-      "charging": false,
-      "optimal": false
-    },
-    {
-      "start_utc": "2026-12-09T14:15:00+00:00",
-      "price_cents_kwh": 24.109,
-      "charging": false,
-      "optimal": false
-    },
-    {
-      "start_utc": "2026-12-09T14:30:00+00:00",
-      "price_cents_kwh": 22.399,
-      "charging": false,
-      "optimal": false
-    },
-    {
-      "start_utc": "2026-12-09T14:45:00+00:00",
-      "price_cents_kwh": 19.027,
-      "charging": false,
-      "optimal": false
-    },
-    {
-      "start_utc": "2026-12-09T15:00:00+00:00",
-      "price_cents_kwh": 25.36,
-      "charging": false,
-      "optimal": false
-    },
-    {
-      "start_utc": "2026-12-09T15:15:00+00:00",
-      "price_cents_kwh": 22.277,
-      "charging": false,
-      "optimal": false
-    },
-    {
-      "start_utc": "2026-12-09T15:30:00+00:00",
-      "price_cents_kwh": 17.367,
-      "charging": false,
-      "optimal": false
-    },
-    {
-      "start_utc": "2026-12-09T15:45:00+00:00",
-      "price_cents_kwh": 14.999,
-      "charging": false,
-      "optimal": false
-    },
-    {
-      "start_utc": "2026-12-09T16:00:00+00:00",
-      "price_cents_kwh": 14.999,
-      "charging": false,
-      "optimal": false
-    },
-    {
-      "start_utc": "2026-12-09T16:15:00+00:00",
-      "price_cents_kwh": 13.02,
-      "charging": false,
-      "optimal": false
-    },
-    {
-      "start_utc": "2026-12-09T16:30:00+00:00",
-      "price_cents_kwh": 9.0,
-      "charging": false,
-      "optimal": false
-    },
-    {
-      "start_utc": "2026-12-09T16:45:00+00:00",
-      "price_cents_kwh": 6.181,
-      "charging": false,
-      "optimal": false
-    },
-    {
-      "start_utc": "2026-12-09T17:00:00+00:00",
-      "price_cents_kwh": 11.464,
-      "charging": false,
-      "optimal": false
-    },
-    {
-      "start_utc": "2026-12-09T17:15:00+00:00",
-      "price_cents_kwh": 6.415,
-      "charging": false,
-      "optimal": false
-    },
-    {
-      "start_utc": "2026-12-09T17:30:00+00:00",
-      "price_cents_kwh": 5.024,
-      "charging": false,
-      "optimal": false
-    },
-    {
-      "start_utc": "2026-12-09T17:45:00+00:00",
-      "price_cents_kwh": 4.198,
-      "charging": false,
-      "optimal": false
-    },
-    {
-      "start_utc": "2026-12-09T18:00:00+00:00",
-      "price_cents_kwh": 4.294,
-      "charging": false,
-      "optimal": false
-    },
-    {
-      "start_utc": "2026-12-09T18:15:00+00:00",
-      "price_cents_kwh": 3.567,
-      "charging": false,
-      "optimal": false
-    },
-    {
-      "start_utc": "2026-12-09T18:30:00+00:00",
-      "price_cents_kwh": 2.899,
-      "charging": false,
-      "optimal": false
-    },
-    {
-      "start_utc": "2026-12-09T18:45:00+00:00",
-      "price_cents_kwh": 3.238,
-      "charging": false,
-      "optimal": false
-    },
-    {
-      "start_utc": "2026-12-09T19:00:00+00:00",
-      "price_cents_kwh": 3.807,
-      "charging": false,
-      "optimal": false
-    },
-    {
-      "start_utc": "2026-12-09T19:15:00+00:00",
-      "price_cents_kwh": 3.115,
-      "charging": false,
-      "optimal": false
-    },
-    {
-      "start_utc": "2026-12-09T19:30:00+00:00",
-      "price_cents_kwh": 3.435,
-      "charging": false,
-      "optimal": false
-    },
-    {
-      "start_utc": "2026-12-09T19:45:00+00:00",
-      "price_cents_kwh": 3.298,
-      "charging": false,
-      "optimal": false
-    },
-    {
-      "start_utc": "2026-12-09T20:00:00+00:00",
-      "price_cents_kwh": 3.674,
-      "charging": false,
-      "optimal": false
-    },
-    {
-      "start_utc": "2026-12-09T20:15:00+00:00",
-      "price_cents_kwh": 3.757,
-      "charging": false,
-      "optimal": false
-    },
-    {
-      "start_utc": "2026-12-09T20:30:00+00:00",
-      "price_cents_kwh": 4.197,
-      "charging": false,
-      "optimal": false
-    },
-    {
-      "start_utc": "2026-12-09T20:45:00+00:00",
-      "price_cents_kwh": 4.44,
-      "charging": false,
-      "optimal": false
-    },
-    {
-      "start_utc": "2026-12-09T21:00:00+00:00",
-      "price_cents_kwh": 5.0,
-      "charging": false,
-      "optimal": false
-    },
-    {
-      "start_utc": "2026-12-09T21:15:00+00:00",
-      "price_cents_kwh": 4.406,
-      "charging": false,
-      "optimal": false
-    },
-    {
-      "start_utc": "2026-12-09T21:30:00+00:00",
-      "price_cents_kwh": 4.296,
-      "charging": false,
-      "optimal": false
-    },
-    {
-      "start_utc": "2026-12-09T21:45:00+00:00",
-      "price_cents_kwh": 4.338,
-      "charging": false,
-      "optimal": false
-    },
-    {
-      "start_utc": "2026-12-09T22:00:00+00:00",
-      "price_cents_kwh": 4.741,
-      "charging": false,
-      "optimal": false
-    },
-    {
-      "start_utc": "2026-12-09T22:15:00+00:00",
-      "price_cents_kwh": 4.176,
-      "charging": false,
-      "optimal": false
-    },
-    {
-      "start_utc": "2026-12-09T22:30:00+00:00",
-      "price_cents_kwh": 3.95,
-      "charging": false,
-      "optimal": false
-    },
-    {
-      "start_utc": "2026-12-09T22:45:00+00:00",
-      "price_cents_kwh": 3.137,
-      "charging": false,
-      "optimal": false
-    },
     {
       "start_utc": "2026-12-09T23:00:00+00:00",
       "price_cents_kwh": 3.962,
@@ -1011,43 +427,43 @@
       "start_utc": "2026-12-10T15:00:00+00:00",
       "price_cents_kwh": 5.0,
       "charging": false,
-      "optimal": true
+      "optimal": false
     },
     {
       "start_utc": "2026-12-10T15:15:00+00:00",
       "price_cents_kwh": 5.0,
       "charging": false,
-      "optimal": true
+      "optimal": false
     },
     {
       "start_utc": "2026-12-10T15:30:00+00:00",
       "price_cents_kwh": 5.155,
       "charging": false,
-      "optimal": true
+      "optimal": false
     },
     {
       "start_utc": "2026-12-10T15:45:00+00:00",
       "price_cents_kwh": 5.413,
       "charging": false,
-      "optimal": true
+      "optimal": false
     },
     {
       "start_utc": "2026-12-10T16:00:00+00:00",
       "price_cents_kwh": 5.0,
       "charging": false,
-      "optimal": true
+      "optimal": false
     },
     {
       "start_utc": "2026-12-10T16:15:00+00:00",
       "price_cents_kwh": 5.0,
       "charging": false,
-      "optimal": true
+      "optimal": false
     },
     {
       "start_utc": "2026-12-10T16:30:00+00:00",
       "price_cents_kwh": 5.0,
       "charging": false,
-      "optimal": true
+      "optimal": false
     },
     {
       "start_utc": "2026-12-10T16:45:00+00:00",
@@ -1059,19 +475,19 @@
       "start_utc": "2026-12-10T17:00:00+00:00",
       "price_cents_kwh": 4.999,
       "charging": false,
-      "optimal": true
+      "optimal": false
     },
     {
       "start_utc": "2026-12-10T17:15:00+00:00",
       "price_cents_kwh": 5.0,
       "charging": false,
-      "optimal": true
+      "optimal": false
     },
     {
       "start_utc": "2026-12-10T17:30:00+00:00",
       "price_cents_kwh": 5.0,
       "charging": false,
-      "optimal": true
+      "optimal": false
     },
     {
       "start_utc": "2026-12-10T17:45:00+00:00",
@@ -1083,13 +499,13 @@
       "start_utc": "2026-12-10T18:00:00+00:00",
       "price_cents_kwh": 5.0,
       "charging": false,
-      "optimal": true
+      "optimal": false
     },
     {
       "start_utc": "2026-12-10T18:15:00+00:00",
       "price_cents_kwh": 5.412,
       "charging": false,
-      "optimal": true
+      "optimal": false
     },
     {
       "start_utc": "2026-12-10T18:30:00+00:00",
@@ -1112,37 +528,37 @@
     {
       "start_utc": "2026-12-10T19:15:00+00:00",
       "price_cents_kwh": 5.999,
-      "charging": true,
+      "charging": false,
       "optimal": false
     },
     {
       "start_utc": "2026-12-10T19:30:00+00:00",
       "price_cents_kwh": 5.962,
-      "charging": true,
+      "charging": false,
       "optimal": false
     },
     {
       "start_utc": "2026-12-10T19:45:00+00:00",
       "price_cents_kwh": 5.38,
-      "charging": true,
+      "charging": false,
       "optimal": false
     },
     {
       "start_utc": "2026-12-10T20:00:00+00:00",
       "price_cents_kwh": 6.042,
-      "charging": true,
+      "charging": false,
       "optimal": false
     },
     {
       "start_utc": "2026-12-10T20:15:00+00:00",
       "price_cents_kwh": 5.329,
-      "charging": true,
+      "charging": false,
       "optimal": false
     },
     {
       "start_utc": "2026-12-10T20:30:00+00:00",
       "price_cents_kwh": 5.999,
-      "charging": true,
+      "charging": false,
       "optimal": false
     },
     {
@@ -1166,37 +582,37 @@
     {
       "start_utc": "2026-12-10T21:30:00+00:00",
       "price_cents_kwh": 5.38,
-      "charging": true,
+      "charging": false,
       "optimal": false
     },
     {
       "start_utc": "2026-12-10T21:45:00+00:00",
       "price_cents_kwh": 5.267,
-      "charging": true,
+      "charging": false,
       "optimal": false
     },
     {
       "start_utc": "2026-12-10T22:00:00+00:00",
       "price_cents_kwh": 6.94,
-      "charging": true,
+      "charging": false,
       "optimal": false
     },
     {
       "start_utc": "2026-12-10T22:15:00+00:00",
       "price_cents_kwh": 6.402,
-      "charging": true,
+      "charging": false,
       "optimal": false
     },
     {
       "start_utc": "2026-12-10T22:30:00+00:00",
       "price_cents_kwh": 5.713,
-      "charging": true,
+      "charging": false,
       "optimal": false
     },
     {
       "start_utc": "2026-12-10T22:45:00+00:00",
       "price_cents_kwh": 5.155,
-      "charging": true,
+      "charging": false,
       "optimal": false
     },
     {
@@ -1777,672 +1193,4732 @@
     },
     {
       "start_utc": "2026-12-11T23:00:00+00:00",
-      "price_cents_kwh": 6.3507,
+      "price_cents_kwh": 6.6773,
       "charging": false,
       "optimal": false,
       "forecasted": true
     },
     {
       "start_utc": "2026-12-11T23:15:00+00:00",
-      "price_cents_kwh": 6.3507,
+      "price_cents_kwh": 6.6773,
       "charging": false,
       "optimal": false,
       "forecasted": true
     },
     {
       "start_utc": "2026-12-11T23:30:00+00:00",
-      "price_cents_kwh": 6.3507,
+      "price_cents_kwh": 6.6773,
       "charging": false,
       "optimal": false,
       "forecasted": true
     },
     {
       "start_utc": "2026-12-11T23:45:00+00:00",
-      "price_cents_kwh": 6.3507,
+      "price_cents_kwh": 6.6773,
       "charging": false,
       "optimal": false,
       "forecasted": true
     },
     {
       "start_utc": "2026-12-12T00:00:00+00:00",
-      "price_cents_kwh": 5.0089,
+      "price_cents_kwh": 4.7589,
       "charging": false,
       "optimal": false,
       "forecasted": true
     },
     {
       "start_utc": "2026-12-12T00:15:00+00:00",
-      "price_cents_kwh": 5.0089,
+      "price_cents_kwh": 4.7589,
       "charging": false,
       "optimal": false,
       "forecasted": true
     },
     {
       "start_utc": "2026-12-12T00:30:00+00:00",
-      "price_cents_kwh": 5.0089,
-      "charging": false,
-      "optimal": false,
+      "price_cents_kwh": 4.7589,
+      "charging": true,
+      "optimal": true,
       "forecasted": true
     },
     {
       "start_utc": "2026-12-12T00:45:00+00:00",
-      "price_cents_kwh": 5.0089,
-      "charging": false,
-      "optimal": false,
+      "price_cents_kwh": 4.7589,
+      "charging": true,
+      "optimal": true,
       "forecasted": true
     },
     {
       "start_utc": "2026-12-12T01:00:00+00:00",
-      "price_cents_kwh": 4.8039,
-      "charging": false,
-      "optimal": false,
+      "price_cents_kwh": 4.6319,
+      "charging": true,
+      "optimal": true,
       "forecasted": true
     },
     {
       "start_utc": "2026-12-12T01:15:00+00:00",
-      "price_cents_kwh": 4.8039,
-      "charging": false,
-      "optimal": false,
+      "price_cents_kwh": 4.6319,
+      "charging": true,
+      "optimal": true,
       "forecasted": true
     },
     {
       "start_utc": "2026-12-12T01:30:00+00:00",
-      "price_cents_kwh": 4.8039,
-      "charging": false,
-      "optimal": false,
+      "price_cents_kwh": 4.6319,
+      "charging": true,
+      "optimal": true,
       "forecasted": true
     },
     {
       "start_utc": "2026-12-12T01:45:00+00:00",
-      "price_cents_kwh": 4.8039,
-      "charging": false,
-      "optimal": false,
+      "price_cents_kwh": 4.6319,
+      "charging": true,
+      "optimal": true,
       "forecasted": true
     },
     {
       "start_utc": "2026-12-12T02:00:00+00:00",
-      "price_cents_kwh": 4.6849,
-      "charging": false,
-      "optimal": false,
+      "price_cents_kwh": 4.2837,
+      "charging": true,
+      "optimal": true,
       "forecasted": true
     },
     {
       "start_utc": "2026-12-12T02:15:00+00:00",
-      "price_cents_kwh": 4.6849,
-      "charging": false,
-      "optimal": false,
+      "price_cents_kwh": 4.2837,
+      "charging": true,
+      "optimal": true,
       "forecasted": true
     },
     {
       "start_utc": "2026-12-12T02:30:00+00:00",
-      "price_cents_kwh": 4.6849,
-      "charging": false,
-      "optimal": false,
+      "price_cents_kwh": 4.2837,
+      "charging": true,
+      "optimal": true,
       "forecasted": true
     },
     {
       "start_utc": "2026-12-12T02:45:00+00:00",
-      "price_cents_kwh": 4.6849,
-      "charging": false,
-      "optimal": false,
+      "price_cents_kwh": 4.2837,
+      "charging": true,
+      "optimal": true,
       "forecasted": true
     },
     {
       "start_utc": "2026-12-12T03:00:00+00:00",
-      "price_cents_kwh": 4.2846,
-      "charging": false,
-      "optimal": false,
+      "price_cents_kwh": 3.9247,
+      "charging": true,
+      "optimal": true,
       "forecasted": true
     },
     {
       "start_utc": "2026-12-12T03:15:00+00:00",
-      "price_cents_kwh": 4.2846,
-      "charging": false,
-      "optimal": false,
+      "price_cents_kwh": 3.9247,
+      "charging": true,
+      "optimal": true,
       "forecasted": true
     },
     {
       "start_utc": "2026-12-12T03:30:00+00:00",
-      "price_cents_kwh": 4.2846,
-      "charging": false,
-      "optimal": false,
+      "price_cents_kwh": 3.9247,
+      "charging": true,
+      "optimal": true,
       "forecasted": true
     },
     {
       "start_utc": "2026-12-12T03:45:00+00:00",
-      "price_cents_kwh": 4.2846,
-      "charging": false,
-      "optimal": false,
+      "price_cents_kwh": 3.9247,
+      "charging": true,
+      "optimal": true,
       "forecasted": true
     },
     {
       "start_utc": "2026-12-12T04:00:00+00:00",
-      "price_cents_kwh": 4.3178,
-      "charging": false,
-      "optimal": false,
+      "price_cents_kwh": 3.8885,
+      "charging": true,
+      "optimal": true,
       "forecasted": true
     },
     {
       "start_utc": "2026-12-12T04:15:00+00:00",
-      "price_cents_kwh": 4.3178,
-      "charging": false,
-      "optimal": false,
+      "price_cents_kwh": 3.8885,
+      "charging": true,
+      "optimal": true,
       "forecasted": true
     },
     {
       "start_utc": "2026-12-12T04:30:00+00:00",
-      "price_cents_kwh": 4.3178,
-      "charging": false,
-      "optimal": false,
+      "price_cents_kwh": 3.8885,
+      "charging": true,
+      "optimal": true,
       "forecasted": true
     },
     {
       "start_utc": "2026-12-12T04:45:00+00:00",
-      "price_cents_kwh": 4.3178,
-      "charging": false,
-      "optimal": false,
+      "price_cents_kwh": 3.8885,
+      "charging": true,
+      "optimal": true,
       "forecasted": true
     },
     {
       "start_utc": "2026-12-12T05:00:00+00:00",
-      "price_cents_kwh": 4.9793,
-      "charging": false,
-      "optimal": false,
+      "price_cents_kwh": 4.4451,
+      "charging": true,
+      "optimal": true,
       "forecasted": true
     },
     {
       "start_utc": "2026-12-12T05:15:00+00:00",
-      "price_cents_kwh": 4.9793,
-      "charging": false,
-      "optimal": false,
+      "price_cents_kwh": 4.4451,
+      "charging": true,
+      "optimal": true,
       "forecasted": true
     },
     {
       "start_utc": "2026-12-12T05:30:00+00:00",
-      "price_cents_kwh": 4.9793,
-      "charging": false,
-      "optimal": false,
+      "price_cents_kwh": 4.4451,
+      "charging": true,
+      "optimal": true,
       "forecasted": true
     },
     {
       "start_utc": "2026-12-12T05:45:00+00:00",
-      "price_cents_kwh": 4.9793,
-      "charging": false,
-      "optimal": false,
+      "price_cents_kwh": 4.4451,
+      "charging": true,
+      "optimal": true,
       "forecasted": true
     },
     {
       "start_utc": "2026-12-12T06:00:00+00:00",
-      "price_cents_kwh": 6.1251,
+      "price_cents_kwh": 6.3886,
       "charging": false,
       "optimal": false,
       "forecasted": true
     },
     {
       "start_utc": "2026-12-12T06:15:00+00:00",
-      "price_cents_kwh": 6.1251,
+      "price_cents_kwh": 6.3886,
       "charging": false,
       "optimal": false,
       "forecasted": true
     },
     {
       "start_utc": "2026-12-12T06:30:00+00:00",
-      "price_cents_kwh": 6.1251,
+      "price_cents_kwh": 6.3886,
       "charging": false,
       "optimal": false,
       "forecasted": true
     },
     {
       "start_utc": "2026-12-12T06:45:00+00:00",
-      "price_cents_kwh": 6.1251,
+      "price_cents_kwh": 6.3886,
       "charging": false,
       "optimal": false,
       "forecasted": true
     },
     {
       "start_utc": "2026-12-12T07:00:00+00:00",
-      "price_cents_kwh": 7.1322,
+      "price_cents_kwh": 6.2658,
       "charging": false,
       "optimal": false,
       "forecasted": true
     },
     {
       "start_utc": "2026-12-12T07:15:00+00:00",
-      "price_cents_kwh": 7.1322,
+      "price_cents_kwh": 6.2658,
       "charging": false,
       "optimal": false,
       "forecasted": true
     },
     {
       "start_utc": "2026-12-12T07:30:00+00:00",
-      "price_cents_kwh": 7.1322,
+      "price_cents_kwh": 6.2658,
       "charging": false,
       "optimal": false,
       "forecasted": true
     },
     {
       "start_utc": "2026-12-12T07:45:00+00:00",
-      "price_cents_kwh": 7.1322,
+      "price_cents_kwh": 6.2658,
       "charging": false,
       "optimal": false,
       "forecasted": true
     },
     {
       "start_utc": "2026-12-12T08:00:00+00:00",
-      "price_cents_kwh": 7.3473,
+      "price_cents_kwh": 6.1773,
       "charging": false,
       "optimal": false,
       "forecasted": true
     },
     {
       "start_utc": "2026-12-12T08:15:00+00:00",
-      "price_cents_kwh": 7.3473,
+      "price_cents_kwh": 6.1773,
       "charging": false,
       "optimal": false,
       "forecasted": true
     },
     {
       "start_utc": "2026-12-12T08:30:00+00:00",
-      "price_cents_kwh": 7.3473,
+      "price_cents_kwh": 6.1773,
       "charging": false,
       "optimal": false,
       "forecasted": true
     },
     {
       "start_utc": "2026-12-12T08:45:00+00:00",
-      "price_cents_kwh": 7.3473,
+      "price_cents_kwh": 6.1773,
       "charging": false,
       "optimal": false,
       "forecasted": true
     },
     {
       "start_utc": "2026-12-12T09:00:00+00:00",
-      "price_cents_kwh": 7.316,
+      "price_cents_kwh": 6.4042,
       "charging": false,
       "optimal": false,
       "forecasted": true
     },
     {
       "start_utc": "2026-12-12T09:15:00+00:00",
-      "price_cents_kwh": 7.316,
+      "price_cents_kwh": 6.4042,
       "charging": false,
       "optimal": false,
       "forecasted": true
     },
     {
       "start_utc": "2026-12-12T09:30:00+00:00",
-      "price_cents_kwh": 7.316,
+      "price_cents_kwh": 6.4042,
       "charging": false,
       "optimal": false,
       "forecasted": true
     },
     {
       "start_utc": "2026-12-12T09:45:00+00:00",
-      "price_cents_kwh": 7.316,
+      "price_cents_kwh": 6.4042,
       "charging": false,
       "optimal": false,
       "forecasted": true
     },
     {
       "start_utc": "2026-12-12T10:00:00+00:00",
-      "price_cents_kwh": 7.043,
+      "price_cents_kwh": 6.294,
       "charging": false,
       "optimal": false,
       "forecasted": true
     },
     {
       "start_utc": "2026-12-12T10:15:00+00:00",
-      "price_cents_kwh": 7.043,
+      "price_cents_kwh": 6.294,
       "charging": false,
       "optimal": false,
       "forecasted": true
     },
     {
       "start_utc": "2026-12-12T10:30:00+00:00",
-      "price_cents_kwh": 7.043,
+      "price_cents_kwh": 6.294,
       "charging": false,
       "optimal": false,
       "forecasted": true
     },
     {
       "start_utc": "2026-12-12T10:45:00+00:00",
-      "price_cents_kwh": 7.043,
+      "price_cents_kwh": 6.294,
       "charging": false,
       "optimal": false,
       "forecasted": true
     },
     {
       "start_utc": "2026-12-12T11:00:00+00:00",
-      "price_cents_kwh": 7.4623,
+      "price_cents_kwh": 6.7247,
       "charging": false,
       "optimal": false,
       "forecasted": true
     },
     {
       "start_utc": "2026-12-12T11:15:00+00:00",
-      "price_cents_kwh": 7.4623,
+      "price_cents_kwh": 6.7247,
       "charging": false,
       "optimal": false,
       "forecasted": true
     },
     {
       "start_utc": "2026-12-12T11:30:00+00:00",
-      "price_cents_kwh": 7.4623,
+      "price_cents_kwh": 6.7247,
       "charging": false,
       "optimal": false,
       "forecasted": true
     },
     {
       "start_utc": "2026-12-12T11:45:00+00:00",
-      "price_cents_kwh": 7.4623,
+      "price_cents_kwh": 6.7247,
       "charging": false,
       "optimal": false,
       "forecasted": true
     },
     {
       "start_utc": "2026-12-12T12:00:00+00:00",
-      "price_cents_kwh": 6.8823,
+      "price_cents_kwh": 6.0534,
       "charging": false,
       "optimal": false,
       "forecasted": true
     },
     {
       "start_utc": "2026-12-12T12:15:00+00:00",
-      "price_cents_kwh": 6.8823,
+      "price_cents_kwh": 6.0534,
       "charging": false,
       "optimal": false,
       "forecasted": true
     },
     {
       "start_utc": "2026-12-12T12:30:00+00:00",
-      "price_cents_kwh": 6.8823,
+      "price_cents_kwh": 6.0534,
       "charging": false,
       "optimal": false,
       "forecasted": true
     },
     {
       "start_utc": "2026-12-12T12:45:00+00:00",
-      "price_cents_kwh": 6.8823,
+      "price_cents_kwh": 6.0534,
       "charging": false,
       "optimal": false,
       "forecasted": true
     },
     {
       "start_utc": "2026-12-12T13:00:00+00:00",
-      "price_cents_kwh": 6.4552,
+      "price_cents_kwh": 5.9063,
       "charging": false,
       "optimal": false,
       "forecasted": true
     },
     {
       "start_utc": "2026-12-12T13:15:00+00:00",
-      "price_cents_kwh": 6.4552,
+      "price_cents_kwh": 5.9063,
       "charging": false,
       "optimal": false,
       "forecasted": true
     },
     {
       "start_utc": "2026-12-12T13:30:00+00:00",
-      "price_cents_kwh": 6.4552,
+      "price_cents_kwh": 5.9063,
       "charging": false,
       "optimal": false,
       "forecasted": true
     },
     {
       "start_utc": "2026-12-12T13:45:00+00:00",
-      "price_cents_kwh": 6.4552,
+      "price_cents_kwh": 5.9063,
       "charging": false,
       "optimal": false,
       "forecasted": true
     },
     {
       "start_utc": "2026-12-12T14:00:00+00:00",
-      "price_cents_kwh": 7.2269,
+      "price_cents_kwh": 6.7669,
       "charging": false,
       "optimal": false,
       "forecasted": true
     },
     {
       "start_utc": "2026-12-12T14:15:00+00:00",
-      "price_cents_kwh": 7.2269,
+      "price_cents_kwh": 6.7669,
       "charging": false,
       "optimal": false,
       "forecasted": true
     },
     {
       "start_utc": "2026-12-12T14:30:00+00:00",
-      "price_cents_kwh": 7.2269,
+      "price_cents_kwh": 6.7669,
       "charging": false,
       "optimal": false,
       "forecasted": true
     },
     {
       "start_utc": "2026-12-12T14:45:00+00:00",
-      "price_cents_kwh": 7.2269,
+      "price_cents_kwh": 6.7669,
       "charging": false,
       "optimal": false,
       "forecasted": true
     },
     {
       "start_utc": "2026-12-12T15:00:00+00:00",
-      "price_cents_kwh": 7.7331,
+      "price_cents_kwh": 7.0739,
       "charging": false,
       "optimal": false,
       "forecasted": true
     },
     {
       "start_utc": "2026-12-12T15:15:00+00:00",
-      "price_cents_kwh": 7.7331,
+      "price_cents_kwh": 7.0739,
       "charging": false,
       "optimal": false,
       "forecasted": true
     },
     {
       "start_utc": "2026-12-12T15:30:00+00:00",
-      "price_cents_kwh": 7.7331,
+      "price_cents_kwh": 7.0739,
       "charging": false,
       "optimal": false,
       "forecasted": true
     },
     {
       "start_utc": "2026-12-12T15:45:00+00:00",
-      "price_cents_kwh": 7.7331,
+      "price_cents_kwh": 7.0739,
       "charging": false,
       "optimal": false,
       "forecasted": true
     },
     {
       "start_utc": "2026-12-12T16:00:00+00:00",
-      "price_cents_kwh": 8.3555,
+      "price_cents_kwh": 7.8199,
       "charging": false,
       "optimal": false,
       "forecasted": true
     },
     {
       "start_utc": "2026-12-12T16:15:00+00:00",
-      "price_cents_kwh": 8.3555,
+      "price_cents_kwh": 7.8199,
       "charging": false,
       "optimal": false,
       "forecasted": true
     },
     {
       "start_utc": "2026-12-12T16:30:00+00:00",
-      "price_cents_kwh": 8.3555,
+      "price_cents_kwh": 7.8199,
       "charging": false,
       "optimal": false,
       "forecasted": true
     },
     {
       "start_utc": "2026-12-12T16:45:00+00:00",
-      "price_cents_kwh": 8.3555,
+      "price_cents_kwh": 7.8199,
       "charging": false,
       "optimal": false,
       "forecasted": true
     },
     {
       "start_utc": "2026-12-12T17:00:00+00:00",
-      "price_cents_kwh": 9.3119,
+      "price_cents_kwh": 8.1685,
       "charging": false,
       "optimal": false,
       "forecasted": true
     },
     {
       "start_utc": "2026-12-12T17:15:00+00:00",
-      "price_cents_kwh": 9.3119,
+      "price_cents_kwh": 8.1685,
       "charging": false,
       "optimal": false,
       "forecasted": true
     },
     {
       "start_utc": "2026-12-12T17:30:00+00:00",
-      "price_cents_kwh": 9.3119,
+      "price_cents_kwh": 8.1685,
       "charging": false,
       "optimal": false,
       "forecasted": true
     },
     {
       "start_utc": "2026-12-12T17:45:00+00:00",
-      "price_cents_kwh": 9.3119,
+      "price_cents_kwh": 8.1685,
       "charging": false,
       "optimal": false,
       "forecasted": true
     },
     {
       "start_utc": "2026-12-12T18:00:00+00:00",
-      "price_cents_kwh": 8.4912,
+      "price_cents_kwh": 7.9748,
       "charging": false,
       "optimal": false,
       "forecasted": true
     },
     {
       "start_utc": "2026-12-12T18:15:00+00:00",
-      "price_cents_kwh": 8.4912,
+      "price_cents_kwh": 7.9748,
       "charging": false,
       "optimal": false,
       "forecasted": true
     },
     {
       "start_utc": "2026-12-12T18:30:00+00:00",
-      "price_cents_kwh": 8.4912,
+      "price_cents_kwh": 7.9748,
       "charging": false,
       "optimal": false,
       "forecasted": true
     },
     {
       "start_utc": "2026-12-12T18:45:00+00:00",
-      "price_cents_kwh": 8.4912,
+      "price_cents_kwh": 7.9748,
       "charging": false,
       "optimal": false,
       "forecasted": true
     },
     {
       "start_utc": "2026-12-12T19:00:00+00:00",
-      "price_cents_kwh": 6.9907,
+      "price_cents_kwh": 6.5523,
       "charging": false,
       "optimal": false,
       "forecasted": true
     },
     {
       "start_utc": "2026-12-12T19:15:00+00:00",
-      "price_cents_kwh": 6.9907,
+      "price_cents_kwh": 6.5523,
       "charging": false,
       "optimal": false,
       "forecasted": true
     },
     {
       "start_utc": "2026-12-12T19:30:00+00:00",
-      "price_cents_kwh": 6.9907,
+      "price_cents_kwh": 6.5523,
       "charging": false,
       "optimal": false,
       "forecasted": true
     },
     {
       "start_utc": "2026-12-12T19:45:00+00:00",
-      "price_cents_kwh": 6.9907,
+      "price_cents_kwh": 6.5523,
       "charging": false,
       "optimal": false,
       "forecasted": true
     },
     {
       "start_utc": "2026-12-12T20:00:00+00:00",
-      "price_cents_kwh": 6.0596,
+      "price_cents_kwh": 5.8211,
       "charging": false,
       "optimal": false,
       "forecasted": true
     },
     {
       "start_utc": "2026-12-12T20:15:00+00:00",
-      "price_cents_kwh": 6.0596,
+      "price_cents_kwh": 5.8211,
       "charging": false,
       "optimal": false,
       "forecasted": true
     },
     {
       "start_utc": "2026-12-12T20:30:00+00:00",
-      "price_cents_kwh": 6.0596,
+      "price_cents_kwh": 5.8211,
       "charging": false,
       "optimal": false,
       "forecasted": true
     },
     {
       "start_utc": "2026-12-12T20:45:00+00:00",
-      "price_cents_kwh": 6.0596,
+      "price_cents_kwh": 5.8211,
       "charging": false,
       "optimal": false,
       "forecasted": true
     },
     {
       "start_utc": "2026-12-12T21:00:00+00:00",
-      "price_cents_kwh": 5.6055,
+      "price_cents_kwh": 6.1673,
       "charging": false,
       "optimal": false,
       "forecasted": true
     },
     {
       "start_utc": "2026-12-12T21:15:00+00:00",
-      "price_cents_kwh": 5.6055,
+      "price_cents_kwh": 6.1673,
       "charging": false,
       "optimal": false,
       "forecasted": true
     },
     {
       "start_utc": "2026-12-12T21:30:00+00:00",
-      "price_cents_kwh": 5.6055,
+      "price_cents_kwh": 6.1673,
       "charging": false,
       "optimal": false,
       "forecasted": true
     },
     {
       "start_utc": "2026-12-12T21:45:00+00:00",
-      "price_cents_kwh": 5.6055,
+      "price_cents_kwh": 6.1673,
       "charging": false,
       "optimal": false,
       "forecasted": true
     },
     {
       "start_utc": "2026-12-12T22:00:00+00:00",
-      "price_cents_kwh": 5.068,
+      "price_cents_kwh": 5.5434,
       "charging": false,
       "optimal": false,
       "forecasted": true
     },
     {
       "start_utc": "2026-12-12T22:15:00+00:00",
-      "price_cents_kwh": 5.068,
+      "price_cents_kwh": 5.5434,
       "charging": false,
       "optimal": false,
       "forecasted": true
     },
     {
       "start_utc": "2026-12-12T22:30:00+00:00",
-      "price_cents_kwh": 5.068,
+      "price_cents_kwh": 5.5434,
       "charging": false,
       "optimal": false,
       "forecasted": true
     },
     {
       "start_utc": "2026-12-12T22:45:00+00:00",
-      "price_cents_kwh": 5.068,
+      "price_cents_kwh": 5.5434,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-12T23:00:00+00:00",
+      "price_cents_kwh": 5.1612,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-12T23:15:00+00:00",
+      "price_cents_kwh": 5.1612,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-12T23:30:00+00:00",
+      "price_cents_kwh": 5.1612,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-12T23:45:00+00:00",
+      "price_cents_kwh": 5.1612,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T00:00:00+00:00",
+      "price_cents_kwh": 5.2865,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T00:15:00+00:00",
+      "price_cents_kwh": 5.2865,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T00:30:00+00:00",
+      "price_cents_kwh": 5.2865,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T00:45:00+00:00",
+      "price_cents_kwh": 5.2865,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T01:00:00+00:00",
+      "price_cents_kwh": 5.0303,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T01:15:00+00:00",
+      "price_cents_kwh": 5.0303,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T01:30:00+00:00",
+      "price_cents_kwh": 5.0303,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T01:45:00+00:00",
+      "price_cents_kwh": 5.0303,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T02:00:00+00:00",
+      "price_cents_kwh": 4.9964,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T02:15:00+00:00",
+      "price_cents_kwh": 4.9964,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T02:30:00+00:00",
+      "price_cents_kwh": 4.9964,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T02:45:00+00:00",
+      "price_cents_kwh": 4.9964,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T03:00:00+00:00",
+      "price_cents_kwh": 4.8805,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T03:15:00+00:00",
+      "price_cents_kwh": 4.8805,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T03:30:00+00:00",
+      "price_cents_kwh": 4.8805,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T03:45:00+00:00",
+      "price_cents_kwh": 4.8805,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T04:00:00+00:00",
+      "price_cents_kwh": 5.1048,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T04:15:00+00:00",
+      "price_cents_kwh": 5.1048,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T04:30:00+00:00",
+      "price_cents_kwh": 5.1048,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T04:45:00+00:00",
+      "price_cents_kwh": 5.1048,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T05:00:00+00:00",
+      "price_cents_kwh": 5.2765,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T05:15:00+00:00",
+      "price_cents_kwh": 5.2765,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T05:30:00+00:00",
+      "price_cents_kwh": 5.2765,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T05:45:00+00:00",
+      "price_cents_kwh": 5.2765,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T06:00:00+00:00",
+      "price_cents_kwh": 6.3743,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T06:15:00+00:00",
+      "price_cents_kwh": 6.3743,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T06:30:00+00:00",
+      "price_cents_kwh": 6.3743,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T06:45:00+00:00",
+      "price_cents_kwh": 6.3743,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T07:00:00+00:00",
+      "price_cents_kwh": 7.6478,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T07:15:00+00:00",
+      "price_cents_kwh": 7.6478,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T07:30:00+00:00",
+      "price_cents_kwh": 7.6478,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T07:45:00+00:00",
+      "price_cents_kwh": 7.6478,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T08:00:00+00:00",
+      "price_cents_kwh": 8.0584,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T08:15:00+00:00",
+      "price_cents_kwh": 8.0584,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T08:30:00+00:00",
+      "price_cents_kwh": 8.0584,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T08:45:00+00:00",
+      "price_cents_kwh": 8.0584,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T09:00:00+00:00",
+      "price_cents_kwh": 8.4983,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T09:15:00+00:00",
+      "price_cents_kwh": 8.4983,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T09:30:00+00:00",
+      "price_cents_kwh": 8.4983,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T09:45:00+00:00",
+      "price_cents_kwh": 8.4983,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T10:00:00+00:00",
+      "price_cents_kwh": 8.0799,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T10:15:00+00:00",
+      "price_cents_kwh": 8.0799,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T10:30:00+00:00",
+      "price_cents_kwh": 8.0799,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T10:45:00+00:00",
+      "price_cents_kwh": 8.0799,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T11:00:00+00:00",
+      "price_cents_kwh": 8.5165,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T11:15:00+00:00",
+      "price_cents_kwh": 8.5165,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T11:30:00+00:00",
+      "price_cents_kwh": 8.5165,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T11:45:00+00:00",
+      "price_cents_kwh": 8.5165,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T12:00:00+00:00",
+      "price_cents_kwh": 7.9487,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T12:15:00+00:00",
+      "price_cents_kwh": 7.9487,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T12:30:00+00:00",
+      "price_cents_kwh": 7.9487,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T12:45:00+00:00",
+      "price_cents_kwh": 7.9487,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T13:00:00+00:00",
+      "price_cents_kwh": 8.2308,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T13:15:00+00:00",
+      "price_cents_kwh": 8.2308,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T13:30:00+00:00",
+      "price_cents_kwh": 8.2308,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T13:45:00+00:00",
+      "price_cents_kwh": 8.2308,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T14:00:00+00:00",
+      "price_cents_kwh": 8.3537,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T14:15:00+00:00",
+      "price_cents_kwh": 8.3537,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T14:30:00+00:00",
+      "price_cents_kwh": 8.3537,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T14:45:00+00:00",
+      "price_cents_kwh": 8.3537,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T15:00:00+00:00",
+      "price_cents_kwh": 8.331,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T15:15:00+00:00",
+      "price_cents_kwh": 8.331,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T15:30:00+00:00",
+      "price_cents_kwh": 8.331,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T15:45:00+00:00",
+      "price_cents_kwh": 8.331,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T16:00:00+00:00",
+      "price_cents_kwh": 8.6911,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T16:15:00+00:00",
+      "price_cents_kwh": 8.6911,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T16:30:00+00:00",
+      "price_cents_kwh": 8.6911,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T16:45:00+00:00",
+      "price_cents_kwh": 8.6911,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T17:00:00+00:00",
+      "price_cents_kwh": 8.1578,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T17:15:00+00:00",
+      "price_cents_kwh": 8.1578,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T17:30:00+00:00",
+      "price_cents_kwh": 8.1578,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T17:45:00+00:00",
+      "price_cents_kwh": 8.1578,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T18:00:00+00:00",
+      "price_cents_kwh": 8.0033,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T18:15:00+00:00",
+      "price_cents_kwh": 8.0033,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T18:30:00+00:00",
+      "price_cents_kwh": 8.0033,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T18:45:00+00:00",
+      "price_cents_kwh": 8.0033,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T19:00:00+00:00",
+      "price_cents_kwh": 6.7588,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T19:15:00+00:00",
+      "price_cents_kwh": 6.7588,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T19:30:00+00:00",
+      "price_cents_kwh": 6.7588,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T19:45:00+00:00",
+      "price_cents_kwh": 6.7588,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T20:00:00+00:00",
+      "price_cents_kwh": 6.4868,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T20:15:00+00:00",
+      "price_cents_kwh": 6.4868,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T20:30:00+00:00",
+      "price_cents_kwh": 6.4868,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T20:45:00+00:00",
+      "price_cents_kwh": 6.4868,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T21:00:00+00:00",
+      "price_cents_kwh": 6.1755,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T21:15:00+00:00",
+      "price_cents_kwh": 6.1755,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T21:30:00+00:00",
+      "price_cents_kwh": 6.1755,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T21:45:00+00:00",
+      "price_cents_kwh": 6.1755,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T22:00:00+00:00",
+      "price_cents_kwh": 5.762,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T22:15:00+00:00",
+      "price_cents_kwh": 5.762,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T22:30:00+00:00",
+      "price_cents_kwh": 5.762,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T22:45:00+00:00",
+      "price_cents_kwh": 5.762,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T23:00:00+00:00",
+      "price_cents_kwh": 6.729,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T23:15:00+00:00",
+      "price_cents_kwh": 6.729,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T23:30:00+00:00",
+      "price_cents_kwh": 6.729,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-13T23:45:00+00:00",
+      "price_cents_kwh": 6.729,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T00:00:00+00:00",
+      "price_cents_kwh": 9.1993,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T00:15:00+00:00",
+      "price_cents_kwh": 9.1993,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T00:30:00+00:00",
+      "price_cents_kwh": 9.1993,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T00:45:00+00:00",
+      "price_cents_kwh": 9.1993,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T01:00:00+00:00",
+      "price_cents_kwh": 11.1618,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T01:15:00+00:00",
+      "price_cents_kwh": 11.1618,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T01:30:00+00:00",
+      "price_cents_kwh": 11.1618,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T01:45:00+00:00",
+      "price_cents_kwh": 11.1618,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T02:00:00+00:00",
+      "price_cents_kwh": 10.9514,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T02:15:00+00:00",
+      "price_cents_kwh": 10.9514,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T02:30:00+00:00",
+      "price_cents_kwh": 10.9514,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T02:45:00+00:00",
+      "price_cents_kwh": 10.9514,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T03:00:00+00:00",
+      "price_cents_kwh": 10.9062,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T03:15:00+00:00",
+      "price_cents_kwh": 10.9062,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T03:30:00+00:00",
+      "price_cents_kwh": 10.9062,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T03:45:00+00:00",
+      "price_cents_kwh": 10.9062,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T04:00:00+00:00",
+      "price_cents_kwh": 11.2446,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T04:15:00+00:00",
+      "price_cents_kwh": 11.2446,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T04:30:00+00:00",
+      "price_cents_kwh": 11.2446,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T04:45:00+00:00",
+      "price_cents_kwh": 11.2446,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T05:00:00+00:00",
+      "price_cents_kwh": 12.5973,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T05:15:00+00:00",
+      "price_cents_kwh": 12.5973,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T05:30:00+00:00",
+      "price_cents_kwh": 12.5973,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T05:45:00+00:00",
+      "price_cents_kwh": 12.5973,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T06:00:00+00:00",
+      "price_cents_kwh": 15.1402,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T06:15:00+00:00",
+      "price_cents_kwh": 15.1402,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T06:30:00+00:00",
+      "price_cents_kwh": 15.1402,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T06:45:00+00:00",
+      "price_cents_kwh": 15.1402,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T07:00:00+00:00",
+      "price_cents_kwh": 16.3356,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T07:15:00+00:00",
+      "price_cents_kwh": 16.3356,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T07:30:00+00:00",
+      "price_cents_kwh": 16.3356,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T07:45:00+00:00",
+      "price_cents_kwh": 16.3356,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T08:00:00+00:00",
+      "price_cents_kwh": 16.6953,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T08:15:00+00:00",
+      "price_cents_kwh": 16.6953,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T08:30:00+00:00",
+      "price_cents_kwh": 16.6953,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T08:45:00+00:00",
+      "price_cents_kwh": 16.6953,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T09:00:00+00:00",
+      "price_cents_kwh": 16.1819,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T09:15:00+00:00",
+      "price_cents_kwh": 16.1819,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T09:30:00+00:00",
+      "price_cents_kwh": 16.1819,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T09:45:00+00:00",
+      "price_cents_kwh": 16.1819,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T10:00:00+00:00",
+      "price_cents_kwh": 16.0362,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T10:15:00+00:00",
+      "price_cents_kwh": 16.0362,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T10:30:00+00:00",
+      "price_cents_kwh": 16.0362,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T10:45:00+00:00",
+      "price_cents_kwh": 16.0362,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T11:00:00+00:00",
+      "price_cents_kwh": 15.6492,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T11:15:00+00:00",
+      "price_cents_kwh": 15.6492,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T11:30:00+00:00",
+      "price_cents_kwh": 15.6492,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T11:45:00+00:00",
+      "price_cents_kwh": 15.6492,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T12:00:00+00:00",
+      "price_cents_kwh": 15.8045,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T12:15:00+00:00",
+      "price_cents_kwh": 15.8045,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T12:30:00+00:00",
+      "price_cents_kwh": 15.8045,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T12:45:00+00:00",
+      "price_cents_kwh": 15.8045,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T13:00:00+00:00",
+      "price_cents_kwh": 18.0886,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T13:15:00+00:00",
+      "price_cents_kwh": 18.0886,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T13:30:00+00:00",
+      "price_cents_kwh": 18.0886,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T13:45:00+00:00",
+      "price_cents_kwh": 18.0886,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T14:00:00+00:00",
+      "price_cents_kwh": 18.0758,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T14:15:00+00:00",
+      "price_cents_kwh": 18.0758,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T14:30:00+00:00",
+      "price_cents_kwh": 18.0758,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T14:45:00+00:00",
+      "price_cents_kwh": 18.0758,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T15:00:00+00:00",
+      "price_cents_kwh": 18.4064,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T15:15:00+00:00",
+      "price_cents_kwh": 18.4064,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T15:30:00+00:00",
+      "price_cents_kwh": 18.4064,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T15:45:00+00:00",
+      "price_cents_kwh": 18.4064,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T16:00:00+00:00",
+      "price_cents_kwh": 18.1349,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T16:15:00+00:00",
+      "price_cents_kwh": 18.1349,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T16:30:00+00:00",
+      "price_cents_kwh": 18.1349,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T16:45:00+00:00",
+      "price_cents_kwh": 18.1349,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T17:00:00+00:00",
+      "price_cents_kwh": 17.2865,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T17:15:00+00:00",
+      "price_cents_kwh": 17.2865,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T17:30:00+00:00",
+      "price_cents_kwh": 17.2865,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T17:45:00+00:00",
+      "price_cents_kwh": 17.2865,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T18:00:00+00:00",
+      "price_cents_kwh": 15.7661,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T18:15:00+00:00",
+      "price_cents_kwh": 15.7661,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T18:30:00+00:00",
+      "price_cents_kwh": 15.7661,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T18:45:00+00:00",
+      "price_cents_kwh": 15.7661,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T19:00:00+00:00",
+      "price_cents_kwh": 12.7132,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T19:15:00+00:00",
+      "price_cents_kwh": 12.7132,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T19:30:00+00:00",
+      "price_cents_kwh": 12.7132,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T19:45:00+00:00",
+      "price_cents_kwh": 12.7132,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T20:00:00+00:00",
+      "price_cents_kwh": 12.3365,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T20:15:00+00:00",
+      "price_cents_kwh": 12.3365,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T20:30:00+00:00",
+      "price_cents_kwh": 12.3365,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T20:45:00+00:00",
+      "price_cents_kwh": 12.3365,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T21:00:00+00:00",
+      "price_cents_kwh": 10.0948,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T21:15:00+00:00",
+      "price_cents_kwh": 10.0948,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T21:30:00+00:00",
+      "price_cents_kwh": 10.0948,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T21:45:00+00:00",
+      "price_cents_kwh": 10.0948,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T22:00:00+00:00",
+      "price_cents_kwh": 9.2074,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T22:15:00+00:00",
+      "price_cents_kwh": 9.2074,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T22:30:00+00:00",
+      "price_cents_kwh": 9.2074,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T22:45:00+00:00",
+      "price_cents_kwh": 9.2074,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T23:00:00+00:00",
+      "price_cents_kwh": 8.8195,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T23:15:00+00:00",
+      "price_cents_kwh": 8.8195,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T23:30:00+00:00",
+      "price_cents_kwh": 8.8195,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-14T23:45:00+00:00",
+      "price_cents_kwh": 8.8195,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T00:00:00+00:00",
+      "price_cents_kwh": 9.683,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T00:15:00+00:00",
+      "price_cents_kwh": 9.683,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T00:30:00+00:00",
+      "price_cents_kwh": 9.683,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T00:45:00+00:00",
+      "price_cents_kwh": 9.683,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T01:00:00+00:00",
+      "price_cents_kwh": 9.4601,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T01:15:00+00:00",
+      "price_cents_kwh": 9.4601,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T01:30:00+00:00",
+      "price_cents_kwh": 9.4601,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T01:45:00+00:00",
+      "price_cents_kwh": 9.4601,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T02:00:00+00:00",
+      "price_cents_kwh": 9.1942,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T02:15:00+00:00",
+      "price_cents_kwh": 9.1942,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T02:30:00+00:00",
+      "price_cents_kwh": 9.1942,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T02:45:00+00:00",
+      "price_cents_kwh": 9.1942,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T03:00:00+00:00",
+      "price_cents_kwh": 8.6826,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T03:15:00+00:00",
+      "price_cents_kwh": 8.6826,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T03:30:00+00:00",
+      "price_cents_kwh": 8.6826,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T03:45:00+00:00",
+      "price_cents_kwh": 8.6826,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T04:00:00+00:00",
+      "price_cents_kwh": 8.7529,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T04:15:00+00:00",
+      "price_cents_kwh": 8.7529,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T04:30:00+00:00",
+      "price_cents_kwh": 8.7529,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T04:45:00+00:00",
+      "price_cents_kwh": 8.7529,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T05:00:00+00:00",
+      "price_cents_kwh": 10.8412,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T05:15:00+00:00",
+      "price_cents_kwh": 10.8412,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T05:30:00+00:00",
+      "price_cents_kwh": 10.8412,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T05:45:00+00:00",
+      "price_cents_kwh": 10.8412,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T06:00:00+00:00",
+      "price_cents_kwh": 12.7289,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T06:15:00+00:00",
+      "price_cents_kwh": 12.7289,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T06:30:00+00:00",
+      "price_cents_kwh": 12.7289,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T06:45:00+00:00",
+      "price_cents_kwh": 12.7289,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T07:00:00+00:00",
+      "price_cents_kwh": 13.9232,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T07:15:00+00:00",
+      "price_cents_kwh": 13.9232,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T07:30:00+00:00",
+      "price_cents_kwh": 13.9232,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T07:45:00+00:00",
+      "price_cents_kwh": 13.9232,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T08:00:00+00:00",
+      "price_cents_kwh": 13.7226,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T08:15:00+00:00",
+      "price_cents_kwh": 13.7226,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T08:30:00+00:00",
+      "price_cents_kwh": 13.7226,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T08:45:00+00:00",
+      "price_cents_kwh": 13.7226,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T09:00:00+00:00",
+      "price_cents_kwh": 13.545,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T09:15:00+00:00",
+      "price_cents_kwh": 13.545,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T09:30:00+00:00",
+      "price_cents_kwh": 13.545,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T09:45:00+00:00",
+      "price_cents_kwh": 13.545,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T10:00:00+00:00",
+      "price_cents_kwh": 12.5666,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T10:15:00+00:00",
+      "price_cents_kwh": 12.5666,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T10:30:00+00:00",
+      "price_cents_kwh": 12.5666,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T10:45:00+00:00",
+      "price_cents_kwh": 12.5666,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T11:00:00+00:00",
+      "price_cents_kwh": 12.4038,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T11:15:00+00:00",
+      "price_cents_kwh": 12.4038,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T11:30:00+00:00",
+      "price_cents_kwh": 12.4038,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T11:45:00+00:00",
+      "price_cents_kwh": 12.4038,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T12:00:00+00:00",
+      "price_cents_kwh": 11.8813,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T12:15:00+00:00",
+      "price_cents_kwh": 11.8813,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T12:30:00+00:00",
+      "price_cents_kwh": 11.8813,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T12:45:00+00:00",
+      "price_cents_kwh": 11.8813,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T13:00:00+00:00",
+      "price_cents_kwh": 11.7488,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T13:15:00+00:00",
+      "price_cents_kwh": 11.7488,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T13:30:00+00:00",
+      "price_cents_kwh": 11.7488,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T13:45:00+00:00",
+      "price_cents_kwh": 11.7488,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T14:00:00+00:00",
+      "price_cents_kwh": 10.3936,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T14:15:00+00:00",
+      "price_cents_kwh": 10.3936,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T14:30:00+00:00",
+      "price_cents_kwh": 10.3936,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T14:45:00+00:00",
+      "price_cents_kwh": 10.3936,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T15:00:00+00:00",
+      "price_cents_kwh": 11.0119,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T15:15:00+00:00",
+      "price_cents_kwh": 11.0119,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T15:30:00+00:00",
+      "price_cents_kwh": 11.0119,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T15:45:00+00:00",
+      "price_cents_kwh": 11.0119,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T16:00:00+00:00",
+      "price_cents_kwh": 11.323,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T16:15:00+00:00",
+      "price_cents_kwh": 11.323,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T16:30:00+00:00",
+      "price_cents_kwh": 11.323,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T16:45:00+00:00",
+      "price_cents_kwh": 11.323,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T17:00:00+00:00",
+      "price_cents_kwh": 10.5336,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T17:15:00+00:00",
+      "price_cents_kwh": 10.5336,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T17:30:00+00:00",
+      "price_cents_kwh": 10.5336,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T17:45:00+00:00",
+      "price_cents_kwh": 10.5336,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T18:00:00+00:00",
+      "price_cents_kwh": 10.2318,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T18:15:00+00:00",
+      "price_cents_kwh": 10.2318,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T18:30:00+00:00",
+      "price_cents_kwh": 10.2318,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T18:45:00+00:00",
+      "price_cents_kwh": 10.2318,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T19:00:00+00:00",
+      "price_cents_kwh": 10.1053,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T19:15:00+00:00",
+      "price_cents_kwh": 10.1053,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T19:30:00+00:00",
+      "price_cents_kwh": 10.1053,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T19:45:00+00:00",
+      "price_cents_kwh": 10.1053,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T20:00:00+00:00",
+      "price_cents_kwh": 10.8314,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T20:15:00+00:00",
+      "price_cents_kwh": 10.8314,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T20:30:00+00:00",
+      "price_cents_kwh": 10.8314,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T20:45:00+00:00",
+      "price_cents_kwh": 10.8314,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T21:00:00+00:00",
+      "price_cents_kwh": 10.5333,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T21:15:00+00:00",
+      "price_cents_kwh": 10.5333,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T21:30:00+00:00",
+      "price_cents_kwh": 10.5333,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T21:45:00+00:00",
+      "price_cents_kwh": 10.5333,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T22:00:00+00:00",
+      "price_cents_kwh": 9.7761,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T22:15:00+00:00",
+      "price_cents_kwh": 9.7761,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T22:30:00+00:00",
+      "price_cents_kwh": 9.7761,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T22:45:00+00:00",
+      "price_cents_kwh": 9.7761,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T23:00:00+00:00",
+      "price_cents_kwh": 9.2745,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T23:15:00+00:00",
+      "price_cents_kwh": 9.2745,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T23:30:00+00:00",
+      "price_cents_kwh": 9.2745,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-15T23:45:00+00:00",
+      "price_cents_kwh": 9.2745,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T00:00:00+00:00",
+      "price_cents_kwh": 7.8371,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T00:15:00+00:00",
+      "price_cents_kwh": 7.8371,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T00:30:00+00:00",
+      "price_cents_kwh": 7.8371,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T00:45:00+00:00",
+      "price_cents_kwh": 7.8371,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T01:00:00+00:00",
+      "price_cents_kwh": 7.4897,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T01:15:00+00:00",
+      "price_cents_kwh": 7.4897,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T01:30:00+00:00",
+      "price_cents_kwh": 7.4897,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T01:45:00+00:00",
+      "price_cents_kwh": 7.4897,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T02:00:00+00:00",
+      "price_cents_kwh": 7.7058,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T02:15:00+00:00",
+      "price_cents_kwh": 7.7058,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T02:30:00+00:00",
+      "price_cents_kwh": 7.7058,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T02:45:00+00:00",
+      "price_cents_kwh": 7.7058,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T03:00:00+00:00",
+      "price_cents_kwh": 8.8467,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T03:15:00+00:00",
+      "price_cents_kwh": 8.8467,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T03:30:00+00:00",
+      "price_cents_kwh": 8.8467,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T03:45:00+00:00",
+      "price_cents_kwh": 8.8467,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T04:00:00+00:00",
+      "price_cents_kwh": 9.6339,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T04:15:00+00:00",
+      "price_cents_kwh": 9.6339,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T04:30:00+00:00",
+      "price_cents_kwh": 9.6339,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T04:45:00+00:00",
+      "price_cents_kwh": 9.6339,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T05:00:00+00:00",
+      "price_cents_kwh": 14.0335,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T05:15:00+00:00",
+      "price_cents_kwh": 14.0335,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T05:30:00+00:00",
+      "price_cents_kwh": 14.0335,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T05:45:00+00:00",
+      "price_cents_kwh": 14.0335,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T06:00:00+00:00",
+      "price_cents_kwh": 15.5424,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T06:15:00+00:00",
+      "price_cents_kwh": 15.5424,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T06:30:00+00:00",
+      "price_cents_kwh": 15.5424,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T06:45:00+00:00",
+      "price_cents_kwh": 15.5424,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T07:00:00+00:00",
+      "price_cents_kwh": 15.7926,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T07:15:00+00:00",
+      "price_cents_kwh": 15.7926,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T07:30:00+00:00",
+      "price_cents_kwh": 15.7926,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T07:45:00+00:00",
+      "price_cents_kwh": 15.7926,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T08:00:00+00:00",
+      "price_cents_kwh": 15.3016,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T08:15:00+00:00",
+      "price_cents_kwh": 15.3016,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T08:30:00+00:00",
+      "price_cents_kwh": 15.3016,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T08:45:00+00:00",
+      "price_cents_kwh": 15.3016,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T09:00:00+00:00",
+      "price_cents_kwh": 14.5596,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T09:15:00+00:00",
+      "price_cents_kwh": 14.5596,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T09:30:00+00:00",
+      "price_cents_kwh": 14.5596,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T09:45:00+00:00",
+      "price_cents_kwh": 14.5596,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T10:00:00+00:00",
+      "price_cents_kwh": 14.0919,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T10:15:00+00:00",
+      "price_cents_kwh": 14.0919,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T10:30:00+00:00",
+      "price_cents_kwh": 14.0919,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T10:45:00+00:00",
+      "price_cents_kwh": 14.0919,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T11:00:00+00:00",
+      "price_cents_kwh": 12.3447,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T11:15:00+00:00",
+      "price_cents_kwh": 12.3447,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T11:30:00+00:00",
+      "price_cents_kwh": 12.3447,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T11:45:00+00:00",
+      "price_cents_kwh": 12.3447,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T12:00:00+00:00",
+      "price_cents_kwh": 10.9594,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T12:15:00+00:00",
+      "price_cents_kwh": 10.9594,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T12:30:00+00:00",
+      "price_cents_kwh": 10.9594,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T12:45:00+00:00",
+      "price_cents_kwh": 10.9594,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T13:00:00+00:00",
+      "price_cents_kwh": 9.4464,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T13:15:00+00:00",
+      "price_cents_kwh": 9.4464,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T13:30:00+00:00",
+      "price_cents_kwh": 9.4464,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T13:45:00+00:00",
+      "price_cents_kwh": 9.4464,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T14:00:00+00:00",
+      "price_cents_kwh": 8.5339,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T14:15:00+00:00",
+      "price_cents_kwh": 8.5339,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T14:30:00+00:00",
+      "price_cents_kwh": 8.5339,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T14:45:00+00:00",
+      "price_cents_kwh": 8.5339,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T15:00:00+00:00",
+      "price_cents_kwh": 8.5018,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T15:15:00+00:00",
+      "price_cents_kwh": 8.5018,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T15:30:00+00:00",
+      "price_cents_kwh": 8.5018,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T15:45:00+00:00",
+      "price_cents_kwh": 8.5018,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T16:00:00+00:00",
+      "price_cents_kwh": 9.2016,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T16:15:00+00:00",
+      "price_cents_kwh": 9.2016,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T16:30:00+00:00",
+      "price_cents_kwh": 9.2016,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T16:45:00+00:00",
+      "price_cents_kwh": 9.2016,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T17:00:00+00:00",
+      "price_cents_kwh": 8.6469,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T17:15:00+00:00",
+      "price_cents_kwh": 8.6469,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T17:30:00+00:00",
+      "price_cents_kwh": 8.6469,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T17:45:00+00:00",
+      "price_cents_kwh": 8.6469,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T18:00:00+00:00",
+      "price_cents_kwh": 6.8123,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T18:15:00+00:00",
+      "price_cents_kwh": 6.8123,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T18:30:00+00:00",
+      "price_cents_kwh": 6.8123,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T18:45:00+00:00",
+      "price_cents_kwh": 6.8123,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T19:00:00+00:00",
+      "price_cents_kwh": 6.1252,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T19:15:00+00:00",
+      "price_cents_kwh": 6.1252,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T19:30:00+00:00",
+      "price_cents_kwh": 6.1252,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T19:45:00+00:00",
+      "price_cents_kwh": 6.1252,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T20:00:00+00:00",
+      "price_cents_kwh": 6.8534,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T20:15:00+00:00",
+      "price_cents_kwh": 6.8534,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T20:30:00+00:00",
+      "price_cents_kwh": 6.8534,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T20:45:00+00:00",
+      "price_cents_kwh": 6.8534,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T21:00:00+00:00",
+      "price_cents_kwh": 6.9115,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T21:15:00+00:00",
+      "price_cents_kwh": 6.9115,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T21:30:00+00:00",
+      "price_cents_kwh": 6.9115,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T21:45:00+00:00",
+      "price_cents_kwh": 6.9115,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T22:00:00+00:00",
+      "price_cents_kwh": 6.1858,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T22:15:00+00:00",
+      "price_cents_kwh": 6.1858,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T22:30:00+00:00",
+      "price_cents_kwh": 6.1858,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T22:45:00+00:00",
+      "price_cents_kwh": 6.1858,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T23:00:00+00:00",
+      "price_cents_kwh": 5.7568,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T23:15:00+00:00",
+      "price_cents_kwh": 5.7568,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T23:30:00+00:00",
+      "price_cents_kwh": 5.7568,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-16T23:45:00+00:00",
+      "price_cents_kwh": 5.7568,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T00:00:00+00:00",
+      "price_cents_kwh": 5.5514,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T00:15:00+00:00",
+      "price_cents_kwh": 5.5514,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T00:30:00+00:00",
+      "price_cents_kwh": 5.5514,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T00:45:00+00:00",
+      "price_cents_kwh": 5.5514,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T01:00:00+00:00",
+      "price_cents_kwh": 5.5789,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T01:15:00+00:00",
+      "price_cents_kwh": 5.5789,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T01:30:00+00:00",
+      "price_cents_kwh": 5.5789,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T01:45:00+00:00",
+      "price_cents_kwh": 5.5789,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T02:00:00+00:00",
+      "price_cents_kwh": 5.9249,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T02:15:00+00:00",
+      "price_cents_kwh": 5.9249,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T02:30:00+00:00",
+      "price_cents_kwh": 5.9249,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T02:45:00+00:00",
+      "price_cents_kwh": 5.9249,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T03:00:00+00:00",
+      "price_cents_kwh": 6.3511,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T03:15:00+00:00",
+      "price_cents_kwh": 6.3511,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T03:30:00+00:00",
+      "price_cents_kwh": 6.3511,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T03:45:00+00:00",
+      "price_cents_kwh": 6.3511,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T04:00:00+00:00",
+      "price_cents_kwh": 6.9738,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T04:15:00+00:00",
+      "price_cents_kwh": 6.9738,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T04:30:00+00:00",
+      "price_cents_kwh": 6.9738,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T04:45:00+00:00",
+      "price_cents_kwh": 6.9738,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T05:00:00+00:00",
+      "price_cents_kwh": 7.1775,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T05:15:00+00:00",
+      "price_cents_kwh": 7.1775,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T05:30:00+00:00",
+      "price_cents_kwh": 7.1775,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T05:45:00+00:00",
+      "price_cents_kwh": 7.1775,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T06:00:00+00:00",
+      "price_cents_kwh": 7.7152,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T06:15:00+00:00",
+      "price_cents_kwh": 7.7152,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T06:30:00+00:00",
+      "price_cents_kwh": 7.7152,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T06:45:00+00:00",
+      "price_cents_kwh": 7.7152,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T07:00:00+00:00",
+      "price_cents_kwh": 8.5339,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T07:15:00+00:00",
+      "price_cents_kwh": 8.5339,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T07:30:00+00:00",
+      "price_cents_kwh": 8.5339,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T07:45:00+00:00",
+      "price_cents_kwh": 8.5339,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T08:00:00+00:00",
+      "price_cents_kwh": 8.4136,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T08:15:00+00:00",
+      "price_cents_kwh": 8.4136,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T08:30:00+00:00",
+      "price_cents_kwh": 8.4136,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T08:45:00+00:00",
+      "price_cents_kwh": 8.4136,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T09:00:00+00:00",
+      "price_cents_kwh": 8.2008,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T09:15:00+00:00",
+      "price_cents_kwh": 8.2008,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T09:30:00+00:00",
+      "price_cents_kwh": 8.2008,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T09:45:00+00:00",
+      "price_cents_kwh": 8.2008,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T10:00:00+00:00",
+      "price_cents_kwh": 7.9679,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T10:15:00+00:00",
+      "price_cents_kwh": 7.9679,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T10:30:00+00:00",
+      "price_cents_kwh": 7.9679,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T10:45:00+00:00",
+      "price_cents_kwh": 7.9679,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T11:00:00+00:00",
+      "price_cents_kwh": 6.1319,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T11:15:00+00:00",
+      "price_cents_kwh": 6.1319,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T11:30:00+00:00",
+      "price_cents_kwh": 6.1319,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T11:45:00+00:00",
+      "price_cents_kwh": 6.1319,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T12:00:00+00:00",
+      "price_cents_kwh": 5.6251,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T12:15:00+00:00",
+      "price_cents_kwh": 5.6251,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T12:30:00+00:00",
+      "price_cents_kwh": 5.6251,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T12:45:00+00:00",
+      "price_cents_kwh": 5.6251,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T13:00:00+00:00",
+      "price_cents_kwh": 5.3364,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T13:15:00+00:00",
+      "price_cents_kwh": 5.3364,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T13:30:00+00:00",
+      "price_cents_kwh": 5.3364,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T13:45:00+00:00",
+      "price_cents_kwh": 5.3364,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T14:00:00+00:00",
+      "price_cents_kwh": 4.8302,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T14:15:00+00:00",
+      "price_cents_kwh": 4.8302,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T14:30:00+00:00",
+      "price_cents_kwh": 4.8302,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T14:45:00+00:00",
+      "price_cents_kwh": 4.8302,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T15:00:00+00:00",
+      "price_cents_kwh": 5.4735,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T15:15:00+00:00",
+      "price_cents_kwh": 5.4735,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T15:30:00+00:00",
+      "price_cents_kwh": 5.4735,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T15:45:00+00:00",
+      "price_cents_kwh": 5.4735,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T16:00:00+00:00",
+      "price_cents_kwh": 6.4143,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T16:15:00+00:00",
+      "price_cents_kwh": 6.4143,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T16:30:00+00:00",
+      "price_cents_kwh": 6.4143,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T16:45:00+00:00",
+      "price_cents_kwh": 6.4143,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T17:00:00+00:00",
+      "price_cents_kwh": 6.9353,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T17:15:00+00:00",
+      "price_cents_kwh": 6.9353,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T17:30:00+00:00",
+      "price_cents_kwh": 6.9353,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T17:45:00+00:00",
+      "price_cents_kwh": 6.9353,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T18:00:00+00:00",
+      "price_cents_kwh": 6.6718,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T18:15:00+00:00",
+      "price_cents_kwh": 6.6718,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T18:30:00+00:00",
+      "price_cents_kwh": 6.6718,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T18:45:00+00:00",
+      "price_cents_kwh": 6.6718,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T19:00:00+00:00",
+      "price_cents_kwh": 5.9425,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T19:15:00+00:00",
+      "price_cents_kwh": 5.9425,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T19:30:00+00:00",
+      "price_cents_kwh": 5.9425,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T19:45:00+00:00",
+      "price_cents_kwh": 5.9425,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T20:00:00+00:00",
+      "price_cents_kwh": 5.2775,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T20:15:00+00:00",
+      "price_cents_kwh": 5.2775,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T20:30:00+00:00",
+      "price_cents_kwh": 5.2775,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T20:45:00+00:00",
+      "price_cents_kwh": 5.2775,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T21:00:00+00:00",
+      "price_cents_kwh": 4.1166,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T21:15:00+00:00",
+      "price_cents_kwh": 4.1166,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T21:30:00+00:00",
+      "price_cents_kwh": 4.1166,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T21:45:00+00:00",
+      "price_cents_kwh": 4.1166,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T22:00:00+00:00",
+      "price_cents_kwh": 3.0028,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T22:15:00+00:00",
+      "price_cents_kwh": 3.0028,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T22:30:00+00:00",
+      "price_cents_kwh": 3.0028,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T22:45:00+00:00",
+      "price_cents_kwh": 3.0028,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T23:00:00+00:00",
+      "price_cents_kwh": 3.1407,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T23:15:00+00:00",
+      "price_cents_kwh": 3.1407,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T23:30:00+00:00",
+      "price_cents_kwh": 3.1407,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-17T23:45:00+00:00",
+      "price_cents_kwh": 3.1407,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T00:00:00+00:00",
+      "price_cents_kwh": 4.0016,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T00:15:00+00:00",
+      "price_cents_kwh": 4.0016,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T00:30:00+00:00",
+      "price_cents_kwh": 4.0016,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T00:45:00+00:00",
+      "price_cents_kwh": 4.0016,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T01:00:00+00:00",
+      "price_cents_kwh": 4.5278,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T01:15:00+00:00",
+      "price_cents_kwh": 4.5278,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T01:30:00+00:00",
+      "price_cents_kwh": 4.5278,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T01:45:00+00:00",
+      "price_cents_kwh": 4.5278,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T02:00:00+00:00",
+      "price_cents_kwh": 5.0804,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T02:15:00+00:00",
+      "price_cents_kwh": 5.0804,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T02:30:00+00:00",
+      "price_cents_kwh": 5.0804,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T02:45:00+00:00",
+      "price_cents_kwh": 5.0804,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T03:00:00+00:00",
+      "price_cents_kwh": 5.2319,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T03:15:00+00:00",
+      "price_cents_kwh": 5.2319,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T03:30:00+00:00",
+      "price_cents_kwh": 5.2319,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T03:45:00+00:00",
+      "price_cents_kwh": 5.2319,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T04:00:00+00:00",
+      "price_cents_kwh": 5.9623,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T04:15:00+00:00",
+      "price_cents_kwh": 5.9623,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T04:30:00+00:00",
+      "price_cents_kwh": 5.9623,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T04:45:00+00:00",
+      "price_cents_kwh": 5.9623,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T05:00:00+00:00",
+      "price_cents_kwh": 5.9726,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T05:15:00+00:00",
+      "price_cents_kwh": 5.9726,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T05:30:00+00:00",
+      "price_cents_kwh": 5.9726,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T05:45:00+00:00",
+      "price_cents_kwh": 5.9726,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T06:00:00+00:00",
+      "price_cents_kwh": 6.7408,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T06:15:00+00:00",
+      "price_cents_kwh": 6.7408,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T06:30:00+00:00",
+      "price_cents_kwh": 6.7408,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T06:45:00+00:00",
+      "price_cents_kwh": 6.7408,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T07:00:00+00:00",
+      "price_cents_kwh": 6.9977,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T07:15:00+00:00",
+      "price_cents_kwh": 6.9977,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T07:30:00+00:00",
+      "price_cents_kwh": 6.9977,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T07:45:00+00:00",
+      "price_cents_kwh": 6.9977,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T08:00:00+00:00",
+      "price_cents_kwh": 6.9716,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T08:15:00+00:00",
+      "price_cents_kwh": 6.9716,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T08:30:00+00:00",
+      "price_cents_kwh": 6.9716,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T08:45:00+00:00",
+      "price_cents_kwh": 6.9716,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T09:00:00+00:00",
+      "price_cents_kwh": 6.8252,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T09:15:00+00:00",
+      "price_cents_kwh": 6.8252,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T09:30:00+00:00",
+      "price_cents_kwh": 6.8252,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T09:45:00+00:00",
+      "price_cents_kwh": 6.8252,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T10:00:00+00:00",
+      "price_cents_kwh": 6.0699,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T10:15:00+00:00",
+      "price_cents_kwh": 6.0699,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T10:30:00+00:00",
+      "price_cents_kwh": 6.0699,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T10:45:00+00:00",
+      "price_cents_kwh": 6.0699,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T11:00:00+00:00",
+      "price_cents_kwh": 5.6022,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T11:15:00+00:00",
+      "price_cents_kwh": 5.6022,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T11:30:00+00:00",
+      "price_cents_kwh": 5.6022,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T11:45:00+00:00",
+      "price_cents_kwh": 5.6022,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T12:00:00+00:00",
+      "price_cents_kwh": 4.8167,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T12:15:00+00:00",
+      "price_cents_kwh": 4.8167,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T12:30:00+00:00",
+      "price_cents_kwh": 4.8167,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T12:45:00+00:00",
+      "price_cents_kwh": 4.8167,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T13:00:00+00:00",
+      "price_cents_kwh": 4.8716,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T13:15:00+00:00",
+      "price_cents_kwh": 4.8716,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T13:30:00+00:00",
+      "price_cents_kwh": 4.8716,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T13:45:00+00:00",
+      "price_cents_kwh": 4.8716,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T14:00:00+00:00",
+      "price_cents_kwh": 5.0218,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T14:15:00+00:00",
+      "price_cents_kwh": 5.0218,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T14:30:00+00:00",
+      "price_cents_kwh": 5.0218,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T14:45:00+00:00",
+      "price_cents_kwh": 5.0218,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T15:00:00+00:00",
+      "price_cents_kwh": 4.9166,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T15:15:00+00:00",
+      "price_cents_kwh": 4.9166,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T15:30:00+00:00",
+      "price_cents_kwh": 4.9166,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T15:45:00+00:00",
+      "price_cents_kwh": 4.9166,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T16:00:00+00:00",
+      "price_cents_kwh": 4.5965,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T16:15:00+00:00",
+      "price_cents_kwh": 4.5965,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T16:30:00+00:00",
+      "price_cents_kwh": 4.5965,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T16:45:00+00:00",
+      "price_cents_kwh": 4.5965,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T17:00:00+00:00",
+      "price_cents_kwh": 4.2354,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T17:15:00+00:00",
+      "price_cents_kwh": 4.2354,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T17:30:00+00:00",
+      "price_cents_kwh": 4.2354,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T17:45:00+00:00",
+      "price_cents_kwh": 4.2354,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T18:00:00+00:00",
+      "price_cents_kwh": 3.2912,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T18:15:00+00:00",
+      "price_cents_kwh": 3.2912,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T18:30:00+00:00",
+      "price_cents_kwh": 3.2912,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T18:45:00+00:00",
+      "price_cents_kwh": 3.2912,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T19:00:00+00:00",
+      "price_cents_kwh": 3.4821,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T19:15:00+00:00",
+      "price_cents_kwh": 3.4821,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T19:30:00+00:00",
+      "price_cents_kwh": 3.4821,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T19:45:00+00:00",
+      "price_cents_kwh": 3.4821,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T20:00:00+00:00",
+      "price_cents_kwh": 3.9814,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T20:15:00+00:00",
+      "price_cents_kwh": 3.9814,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T20:30:00+00:00",
+      "price_cents_kwh": 3.9814,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T20:45:00+00:00",
+      "price_cents_kwh": 3.9814,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T21:00:00+00:00",
+      "price_cents_kwh": 3.6039,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T21:15:00+00:00",
+      "price_cents_kwh": 3.6039,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T21:30:00+00:00",
+      "price_cents_kwh": 3.6039,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T21:45:00+00:00",
+      "price_cents_kwh": 3.6039,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T22:00:00+00:00",
+      "price_cents_kwh": 3.475,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T22:15:00+00:00",
+      "price_cents_kwh": 3.475,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T22:30:00+00:00",
+      "price_cents_kwh": 3.475,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T22:45:00+00:00",
+      "price_cents_kwh": 3.475,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T23:00:00+00:00",
+      "price_cents_kwh": 3.4148,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T23:15:00+00:00",
+      "price_cents_kwh": 3.4148,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T23:30:00+00:00",
+      "price_cents_kwh": 3.4148,
+      "charging": false,
+      "optimal": false,
+      "forecasted": true
+    },
+    {
+      "start_utc": "2026-12-18T23:45:00+00:00",
+      "price_cents_kwh": 3.4148,
       "charging": false,
       "optimal": false,
       "forecasted": true
@@ -2454,23 +5930,15 @@
     "stackLevel": 0,
     "chargingProfilePurpose": "TxDefaultProfile",
     "chargingProfileKind": "Absolute",
-    "validFrom": "2026-12-10T19:15:00+00:00",
-    "validTo": "2026-12-10T23:00:00+00:00",
+    "validFrom": "2026-12-12T00:30:00+00:00",
+    "validTo": "2026-12-12T06:00:00+00:00",
     "chargingSchedule": {
-      "startSchedule": "2026-12-10T19:15:00+00:00",
-      "duration": 13500,
+      "startSchedule": "2026-12-12T00:30:00+00:00",
+      "duration": 19800,
       "chargingRateUnit": "W",
       "chargingSchedulePeriod": [
         {
           "startPeriod": 0,
-          "limit": 11000.0
-        },
-        {
-          "startPeriod": 5400,
-          "limit": 0.0
-        },
-        {
-          "startPeriod": 8100,
           "limit": 11000.0
         }
       ]
