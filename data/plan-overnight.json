@@ -4,47 +4,39 @@
   "area": "FI",
   "price_source": "ENTSO-E",
   "timezone": "Europe/Helsinki",
-  "generated_at": "2026-12-19T14:00:55.788512+00:00",
+  "generated_at": "2026-12-19T17:13:15.973959+00:00",
   "utc_offset_hours": 2,
   "price_stats": {
     "min_cents_kwh": 5.072,
     "max_cents_kwh": 12.37,
-    "avg_cents_kwh": 9.0088
+    "avg_cents_kwh": 9.3026
   },
   "required_minutes": 420,
   "retained_minutes": 0,
   "max_windows": 4,
   "total_minutes": 420,
-  "avg_price_cents_kwh": 6.0124,
-  "avg_optimal_price_cents_kwh": 5.9684,
-  "windows_before_merge": 4,
-  "merge_extra_cost_cents_kwh": 0.044,
+  "avg_price_cents_kwh": 6.4817,
+  "avg_optimal_price_cents_kwh": 6.4303,
+  "windows_before_merge": 3,
+  "merge_extra_cost_cents_kwh": 0.0514,
   "preferred_window_start": "any",
   "preferred_window_end": "any",
-  "configured_window_start_utc": "2026-12-19T14:00:55.788512+00:00",
+  "configured_window_start_utc": "2026-12-19T17:13:15.973959+00:00",
   "configured_window_end_utc": "2026-12-20T23:00:00+00:00",
   "schedule_uses_forecast": false,
   "windows": [
     {
-      "start": "16:15",
-      "end": "17:45",
-      "duration_minutes": 90,
-      "avg_price_cents_kwh": 5.7353
-    },
-    {
-      "start": "19:30",
-      "end": "01:00",
-      "duration_minutes": 330,
-      "avg_price_cents_kwh": 6.088
+      "start": "19:15",
+      "end": "02:15",
+      "duration_minutes": 420,
+      "avg_price_cents_kwh": 6.4817
     }
   ],
   "window_starts_utc": [
-    "2026-12-19T14:15:00+00:00",
-    "2026-12-19T17:30:00+00:00"
+    "2026-12-19T17:15:00+00:00"
   ],
   "window_ends_utc": [
-    "2026-12-19T15:45:00+00:00",
-    "2026-12-19T23:00:00+00:00"
+    "2026-12-20T00:15:00+00:00"
   ],
   "price_slots": [
     {
@@ -992,38 +984,38 @@
     {
       "start_utc": "2026-12-19T14:15:00+00:00",
       "price_cents_kwh": 5.114,
-      "charging": true,
-      "optimal": true
+      "charging": false,
+      "optimal": false
     },
     {
       "start_utc": "2026-12-19T14:30:00+00:00",
       "price_cents_kwh": 5.419,
-      "charging": true,
-      "optimal": true
+      "charging": false,
+      "optimal": false
     },
     {
       "start_utc": "2026-12-19T14:45:00+00:00",
       "price_cents_kwh": 6.267,
-      "charging": true,
-      "optimal": true
+      "charging": false,
+      "optimal": false
     },
     {
       "start_utc": "2026-12-19T15:00:00+00:00",
       "price_cents_kwh": 5.168,
-      "charging": true,
-      "optimal": true
+      "charging": false,
+      "optimal": false
     },
     {
       "start_utc": "2026-12-19T15:15:00+00:00",
       "price_cents_kwh": 6.044,
-      "charging": true,
-      "optimal": true
+      "charging": false,
+      "optimal": false
     },
     {
       "start_utc": "2026-12-19T15:30:00+00:00",
       "price_cents_kwh": 6.4,
-      "charging": true,
-      "optimal": true
+      "charging": false,
+      "optimal": false
     },
     {
       "start_utc": "2026-12-19T15:45:00+00:00",
@@ -1035,13 +1027,13 @@
       "start_utc": "2026-12-19T16:00:00+00:00",
       "price_cents_kwh": 5.9,
       "charging": false,
-      "optimal": true
+      "optimal": false
     },
     {
       "start_utc": "2026-12-19T16:15:00+00:00",
       "price_cents_kwh": 6.34,
       "charging": false,
-      "optimal": true
+      "optimal": false
     },
     {
       "start_utc": "2026-12-19T16:30:00+00:00",
@@ -1064,7 +1056,7 @@
     {
       "start_utc": "2026-12-19T17:15:00+00:00",
       "price_cents_kwh": 6.4,
-      "charging": false,
+      "charging": true,
       "optimal": true
     },
     {
@@ -1143,19 +1135,19 @@
       "start_utc": "2026-12-19T20:30:00+00:00",
       "price_cents_kwh": 6.6,
       "charging": true,
-      "optimal": false
+      "optimal": true
     },
     {
       "start_utc": "2026-12-19T20:45:00+00:00",
       "price_cents_kwh": 6.748,
       "charging": true,
-      "optimal": false
+      "optimal": true
     },
     {
       "start_utc": "2026-12-19T21:00:00+00:00",
       "price_cents_kwh": 6.525,
       "charging": true,
-      "optimal": false
+      "optimal": true
     },
     {
       "start_utc": "2026-12-19T21:15:00+00:00",
@@ -1202,32 +1194,32 @@
     {
       "start_utc": "2026-12-19T23:00:00+00:00",
       "price_cents_kwh": 8.453,
-      "charging": false,
+      "charging": true,
       "optimal": false
     },
     {
       "start_utc": "2026-12-19T23:15:00+00:00",
       "price_cents_kwh": 8.089,
-      "charging": false,
+      "charging": true,
       "optimal": false
     },
     {
       "start_utc": "2026-12-19T23:30:00+00:00",
       "price_cents_kwh": 8.503,
-      "charging": false,
+      "charging": true,
       "optimal": false
     },
     {
       "start_utc": "2026-12-19T23:45:00+00:00",
       "price_cents_kwh": 7.837,
-      "charging": false,
-      "optimal": false
+      "charging": true,
+      "optimal": true
     },
     {
       "start_utc": "2026-12-20T00:00:00+00:00",
       "price_cents_kwh": 8.27,
-      "charging": false,
-      "optimal": false
+      "charging": true,
+      "optimal": true
     },
     {
       "start_utc": "2026-12-20T00:15:00+00:00",
@@ -1275,19 +1267,19 @@
       "start_utc": "2026-12-20T02:00:00+00:00",
       "price_cents_kwh": 7.71,
       "charging": false,
-      "optimal": false
+      "optimal": true
     },
     {
       "start_utc": "2026-12-20T02:15:00+00:00",
       "price_cents_kwh": 7.917,
       "charging": false,
-      "optimal": false
+      "optimal": true
     },
     {
       "start_utc": "2026-12-20T02:30:00+00:00",
       "price_cents_kwh": 7.979,
       "charging": false,
-      "optimal": false
+      "optimal": true
     },
     {
       "start_utc": "2026-12-20T02:45:00+00:00",
@@ -2454,23 +2446,15 @@
     "stackLevel": 0,
     "chargingProfilePurpose": "TxDefaultProfile",
     "chargingProfileKind": "Absolute",
-    "validFrom": "2026-12-19T14:15:00+00:00",
-    "validTo": "2026-12-19T23:00:00+00:00",
+    "validFrom": "2026-12-19T17:15:00+00:00",
+    "validTo": "2026-12-20T00:15:00+00:00",
     "chargingSchedule": {
-      "startSchedule": "2026-12-19T14:15:00+00:00",
-      "duration": 31500,
+      "startSchedule": "2026-12-19T17:15:00+00:00",
+      "duration": 25200,
       "chargingRateUnit": "W",
       "chargingSchedulePeriod": [
         {
           "startPeriod": 0,
-          "limit": 11000.0
-        },
-        {
-          "startPeriod": 5400,
-          "limit": 0.0
-        },
-        {
-          "startPeriod": 11700,
           "limit": 11000.0
         }
       ]
